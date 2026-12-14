@@ -3,6 +3,12 @@
 Ein einfacher Viewer für iCalendar-Dateien (`.ics`), bestehend aus einer einzigen HTML-Datei.
 Er zeigt Termine übersichtlich an, ohne sie in einen Kalender zu importieren und ohne etwas hochzuladen.
 
+## Direkt online nutzen
+
+**[ICS-Viewer im Browser öffnen →](https://joergnapp.github.io/ICS-Viewer/ICS-Viewer.html)**
+
+Auch online wird die `.ics`-Datei nur lokal in deinem Browser gelesen und nicht an den Server übertragen.
+
 ## Benutzung
 
 1. `ICS-Viewer.html` herunterladen.
